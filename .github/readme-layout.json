@@ -1,0 +1,139 @@
+{
+  "brand": "Oria",
+  "brand_url": "https://www.oria.one/",
+  "help_url": "https://www.oria.one/docs",
+  "keyword": "PDF to PowerPoint",
+  "title": "Oria - PDF to PowerPoint Claude Skills",
+  "intro": "Map reviewed PDF pages to slide decisions with open-source Claude skills from",
+  "accent": "1e54cc",
+  "logos": {
+    "light": "assets/brand/wordmark-light.svg",
+    "dark": "assets/brand/wordmark-dark.svg"
+  },
+  "alt": "Synthetic PDF inventory shows three pages and two slide decisions, followed by an illustrative Oria slide with 39 same-day pickups per week.",
+  "connected": true,
+  "capabilities": [
+    [
+      "Inventory supplied PDF page text, figure cues and footnotes",
+      true,
+      true
+    ],
+    [
+      "Map reviewed pages to editable rebuild or page image with source locators",
+      true,
+      true
+    ],
+    [
+      "Preview a designed deck through the Oria connector for Claude or ChatGPT",
+      false,
+      true
+    ],
+    [
+      "Export an editable PowerPoint file through the Oria connector",
+      false,
+      true
+    ],
+    [
+      "Redesign one slide at a time with the Oria desktop PowerPoint add-in",
+      false,
+      true
+    ]
+  ],
+  "summary": "Use the local skills to inventory a PDF text export and record how each selected page should become a slide. Use the separately installed Oria connector to preview and export an editable design from an approved rebuild brief.",
+  "manual": "Extract PDF page text, review figures and footnotes against the original, then choose which pages need an editable rebuild and which need the original image.",
+  "subscription": "The local scripts are free under MIT. Oria Starter is $19 a month with 60 tokens, Professional is $59 with 200 tokens, and Team is $399 with 1,200 shared tokens for up to 50 accounts. Prices exclude VAT. The 7-day Starter and Professional trial requires a payment method.",
+  "connection": "The skills read local text and JSON. Install the Oria connector or PowerPoint add-in separately for slide design.",
+  "license": "MIT",
+  "marketplace": {
+    "name": "oria-pdf-to-powerpoint-skills",
+    "plugin": "oria-pdf-to-powerpoint",
+    "version": "0.1.0",
+    "author": "Oria (Oria One Inc.)",
+    "description": "Inventory page-separated PDF text and build a traceable PowerPoint slide brief.",
+    "github_repo": "ArsenOria/oria-pdf-to-powerpoint-skills",
+    "published": true
+  },
+  "overview": "Two offline Claude skills help you review PDF pages before rebuilding slides. Both ship with a Python 3.9+ standard-library script, a synthetic example and exact-output evals.\n\n- [PDF page inventory](skills/pdf-page-inventory/SKILL.md) retains numbered pages, extracted line positions and text cues for figures, tables and notes.\n- [PDF slide mapping](skills/pdf-slide-mapping/SKILL.md) takes a reviewed decision file and builds a brief for the selected pages, with cited excerpts and instructions for editable rebuild or a page image.",
+  "quick_start_heading": "Inventory PDF pages and choose how to rebuild them",
+  "quick_start": "Run both commands from the repository root with Python 3.9 or newer.\n\n```sh\npython3 skills/pdf-page-inventory/scripts/inventory_pages.py examples/pickup-pilot.txt --document 'Synthetic library pickup pilot' > pickup-inventory.json\npython3 skills/pdf-slide-mapping/scripts/map_slides.py pickup-inventory.json examples/pickup-decisions.json\n```\n\nThe example keeps the blank middle page, maps page 1 to an editable rebuild and records an image placement for the floor plan on page 3. [Source PDF](examples/pickup-pilot.pdf) · [Inventory](examples/pickup-inventory.json) · [Slide brief](examples/pickup-slide-brief.md)",
+  "installed_audit": "After installing the plugin, copy the [export and decision examples](examples/README.md) to a working folder and open Claude Code there.\n\n> Use pdf-page-inventory on pickup-pilot.txt and run the bundled script. Use “Synthetic library pickup pilot” as the source label.\n\n> Use pdf-slide-mapping on pickup-inventory.json and pickup-decisions.json. Run the bundled script and show the brief.\n\nCheck the results against the original PDF. [Installed Claude Code run records](tests/README.md)",
+  "install_extracted": "Download or clone this repository. Add the extracted folder as a marketplace and install the plugin. The two example prompts were verified in Claude Code 2.1.316 using an isolated local plugin load.",
+  "install_github": "Enter these commands at the Claude Code prompt to install both skills from this repository.",
+  "install_package": "For a client that accepts individual skills, zip one folder under `skills/` with the repository's LICENSE and NOTICE. Keep each `SKILL.md`, `scripts/`, and `references/` together. The commands require Python 3.9 or newer.",
+  "install_update": "Refresh the marketplace after downloading changes and rerun the quick start to check that the examples match the installed version.",
+  "skills": [
+    {
+      "path": "skills/pdf-page-inventory/SKILL.md",
+      "name": "PDF page inventory",
+      "ask": "Inventory the pages, captions and footnotes in this PDF text export.",
+      "output": "JSON with page numbers, extracted line locators and figure, table or note cues."
+    },
+    {
+      "path": "skills/pdf-slide-mapping/SKILL.md",
+      "name": "PDF slide mapping",
+      "ask": "Map these reviewed PDF pages to PowerPoint slides and retain source evidence.",
+      "output": "A Markdown brief with source page and line references, mapping decisions and supporting cues."
+    }
+  ],
+  "exports": [
+    {
+      "task": "Inventory PDF pages",
+      "report": "Form-feed-separated UTF-8 text export",
+      "example": "examples/pickup-pilot.txt"
+    },
+    {
+      "task": "Map page evidence to slides",
+      "report": "Inventory JSON and reviewed slide decisions",
+      "example": "examples/pickup-decisions.json"
+    }
+  ],
+  "export_note": "Use the original PDF alongside the text export. For selectable text, Poppler can create a page-separated export with `pdftotext -layout input.pdf input.txt`. Keep the page separators. [Poppler manual](https://man.archlinux.org/man/pdftotext.1.en)",
+  "csv_workflow": "Run the inventory on the text export. Inspect the PDF to choose an editable rebuild or original page image for each selected page. Run the mapping with your reviewed decisions and check the resulting page and line references.",
+  "connector_workflow": "Share the approved editable-rebuild brief with the separately installed Oria connector for Claude or ChatGPT. Review the preview before requesting editable PowerPoint export. Keep the approved original images for any page-image decisions. [Oria connector FAQ](https://www.oria.one/docs/connect/faq)",
+  "connect_steps": "1. Install the official connector for your chat client or install the PowerPoint add-in. [Claude](https://www.oria.one/docs/connect/claude) · [ChatGPT](https://www.oria.one/docs/connect/chatgpt) · [PowerPoint](https://www.oria.one/docs/connect/powerpoint)\n2. Sign in with an eligible Oria account and check the plan and token balance. [Billing and usage](https://www.oria.one/docs/billing/overview)\n3. Share your reviewed rebuild brief, check the preview and request editable PowerPoint export through the connector.",
+  "trust": "The bundled scripts read the supplied export and JSON locally and make no network calls. The PDF example and figures are synthetic. Share material you are authorized to send when using Oria’s hosted workflow. Oria says Starter may retain presentation content for history and reuse. It documents different retention terms for Professional, Team and Enterprise. [Oria data storage](https://www.oria.one/docs/security/data-storage)",
+  "limits": "Text exports can lose reading order and visual labels. The inventory uses text cues, so inspect the original PDF before relying on figures or notes. A text-empty page needs visual inspection and may require OCR before any editable rebuild. The local output is a reviewable Markdown brief. For picture insertion or object embedding, use the relevant instructions for supported desktop PowerPoint. [Microsoft’s PDF insertion guide](https://support.microsoft.com/en-us/powerpoint/insert-pdf-file-content-into-a-powerpoint-presentation)\n\nThe Oria PowerPoint web add-in inserts its chosen design as a picture. Its desktop add-in provides editable elements on supported Microsoft 365 builds. The separately installed Claude and ChatGPT connectors can export an editable PowerPoint file. [Oria connector FAQ](https://www.oria.one/docs/connect/faq)",
+  "faq": [
+    {
+      "question": "How can I turn PDF pages into a PowerPoint plan?",
+      "answer": "Export the text with page breaks, inventory it, then record each slide’s source page, mode and reason. Verify the plan against the original PDF."
+    },
+    {
+      "question": "When should I use a page image instead of an editable rebuild?",
+      "answer": "Use a reviewed page image when the position or appearance of original elements matters. Plan an editable rebuild when you need to update the text, labels or charts."
+    },
+    {
+      "question": "How do I preserve figures and footnotes?",
+      "answer": "Review the labelled cues in the export and record the page and line references. Compare every cue and any unlabelled graphic against the PDF."
+    },
+    {
+      "question": "Why is a PDF page marked as having no extracted text?",
+      "answer": "It may be blank, scanned or image-only. Inspect the page visually. For a text-based rebuild, provide a verified text export or OCR result first."
+    },
+    {
+      "question": "Can I insert PDF content directly into PowerPoint?",
+      "answer": "Microsoft documents screen clipping as a picture and inserting a PDF object in supported desktop PowerPoint. Follow the workflow for your version and review the result. [Microsoft PDF insertion guide](https://support.microsoft.com/en-us/powerpoint/insert-pdf-file-content-into-a-powerpoint-presentation)"
+    }
+  ],
+  "sponsor": "Use or share the skills under MIT, or open an issue with synthetic inputs if you find a problem. For hosted slide design and PowerPoint export, see [Oria](https://www.oria.one/).",
+  "contributing": "Include a small synthetic PDF text export or mapping file, the source locator, and the expected and observed behavior. Run the [offline tests](tests/README.md) before opening a pull request.",
+  "official_related": true,
+  "related": [
+    {
+      "name": "Oria Convert Word to PowerPoint Claude Skills",
+      "url": "https://github.com/ArsenOria/oria-word-to-powerpoint-skills",
+      "why": "Outline slides from a native Word document with headings, tables and references."
+    },
+    {
+      "name": "Oria Consulting Slides Claude Skills",
+      "url": "https://github.com/ArsenOria/oria-consulting-slides-skills",
+      "why": "Review action titles and evidence after outlining your deck."
+    },
+    {
+      "name": "Oria AI PowerPoint Generator Claude Skills",
+      "url": "https://github.com/ArsenOria/oria-ai-powerpoint-generator-skills",
+      "why": "Check whether slide elements remain editable in exported decks."
+    }
+  ],
+  "connection_url": "https://www.oria.one/resources/install-oria-in-claude-and-chatgpt"
+}

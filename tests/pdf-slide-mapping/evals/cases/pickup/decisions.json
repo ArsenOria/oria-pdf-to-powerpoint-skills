@@ -1,0 +1,19 @@
+{
+  "title": "Library pickup pilot slide brief",
+  "slides": [
+    {
+      "title": "Same-day pickups reached 39 per week",
+      "page": 1,
+      "mode": "editable-rebuild",
+      "reason": "The pickup counts need editable labels for the next update.",
+      "evidence_lines": [2, 3, 6]
+    },
+    {
+      "title": "Pickup-area floor plan",
+      "page": 3,
+      "mode": "page-image",
+      "reason": "Keep the original entrance and shelf positions together.",
+      "evidence_lines": [6, 11]
+    }
+  ]
+}

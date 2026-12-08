@@ -1,0 +1,5 @@
+{
+  "script": "skills/pdf-page-inventory/scripts/inventory_pages.py",
+  "args": ["input.txt", "--document", "Synthetic library pickup pilot"],
+  "expected": "expected.md"
+}

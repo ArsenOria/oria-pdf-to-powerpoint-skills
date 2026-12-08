@@ -1,0 +1,5 @@
+{
+  "script": "skills/pdf-slide-mapping/scripts/map_slides.py",
+  "args": ["inventory.json", "decisions.json"],
+  "expected": "expected.md"
+}

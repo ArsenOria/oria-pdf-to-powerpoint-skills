@@ -1,0 +1,1 @@
+Use the pdf-slide-mapping skill to run its bundled map_slides.py script with pickup-inventory.json and pickup-decisions.json in this working folder. Return the exact stdout only, with no introduction, code fences, or commentary.

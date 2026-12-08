@@ -1,0 +1,13 @@
+{
+  "skill": "pdf-slide-mapping",
+  "should_trigger": [
+    "Map these PDF pages to slides and keep the original page numbers.",
+    "Record which PDF pages need editable rebuilding and which should be pictures.",
+    "Turn this page inventory and decision list into a slide brief with footnotes."
+  ],
+  "should_not_trigger": [
+    "Read the raw PDF and list the extracted text by page.",
+    "Generate a finished PowerPoint presentation from this image.",
+    "Rearrange the pages in this PDF."
+  ]
+}

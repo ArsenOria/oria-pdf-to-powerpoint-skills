@@ -1,0 +1,33 @@
+{
+  "id": "skill-comparison",
+  "right_title": "Oria connector",
+  "right_kind": "documented",
+  "story": {
+    "headline": ["PDF to", "PowerPoint"],
+    "description": "Review page evidence and choose an editable rebuild or a page image.",
+    "result": {
+      "label": "Claude PDF slide brief",
+      "value": "3 pages, 2 slide plans",
+      "detail": "Rebuild page 1. Use the original floor plan image from page 3."
+    },
+    "draft": {
+      "label": "Source PDF export",
+      "headline": "Library pickup pilot",
+      "rows": [["Page 1", "28 to 39 pickups per week"], ["Page 2", "No extracted text"], ["Page 3", "Floor plan and scale note"]],
+      "note": "The mapping keeps page and line references.",
+      "highlight": false
+    },
+    "slide": {
+      "eyebrow": "Library pickup / Pilot results",
+      "headline": "Weekly pickups rose from 28 to 39",
+      "exhibit": {
+        "type": "metric",
+        "value": "39",
+        "label": "same-day pickups per week",
+        "details": [["Baseline", "28 per week"], ["Pilot scope", "Two weeks"]]
+      },
+      "note": "Source: synthetic PDF, p. 1. Counts exclude locker pickups."
+    },
+    "flow": ["Inventory PDF page text", "Choose rebuild or page image", "Preview the rebuild with Oria"]
+  }
+}

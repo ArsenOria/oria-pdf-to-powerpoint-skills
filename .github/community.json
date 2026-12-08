@@ -1,0 +1,56 @@
+{
+  "project": "Oria - PDF to PowerPoint Claude Skills",
+  "license": "MIT",
+  "year": 2026,
+  "holder": "Oria One Inc.",
+  "version": "0.1.0",
+  "release_date": "2026-12-08",
+  "release_summary": [
+    "Inventory PDF text exports with source pages, line positions and caption or note cues.",
+    "Create a source-linked slide brief with page-image or editable-rebuild decisions.",
+    "Ship a synthetic three-page PDF, four exact-output evals and two live Claude Code runs."
+  ],
+  "independent": false,
+  "sources": [
+    {
+      "name": "Oria",
+      "url": "https://www.oria.one/",
+      "role": "Published Oria branding and product identity."
+    },
+    {
+      "name": "Oria connection FAQ",
+      "url": "https://www.oria.one/docs/connect/faq",
+      "role": "PowerPoint desktop and web behavior, and editable exports from Claude and ChatGPT connectors."
+    },
+    {
+      "name": "Oria billing and usage",
+      "url": "https://www.oria.one/docs/billing/overview",
+      "role": "Plan and usage details for the separate product."
+    },
+    {
+      "name": "Oria support",
+      "url": "https://www.oria.one/docs/help/contact",
+      "role": "Published contact address for the maintainers."
+    },
+    {
+      "name": "Claude Code plugin marketplaces",
+      "url": "https://code.claude.com/docs/en/plugins/create-marketplace",
+      "role": "Marketplace and plugin manifest format."
+    },
+    {
+      "name": "Microsoft PowerPoint PDF insertion guide",
+      "url": "https://support.microsoft.com/en-us/powerpoint/insert-pdf-file-content-into-a-powerpoint-presentation",
+      "role": "Screen clipping and object placement in supported PowerPoint versions."
+    },
+    {
+      "name": "Poppler pdftotext documentation",
+      "url": "https://man.archlinux.org/man/pdftotext.1.en",
+      "role": "Local text layout and page separators."
+    }
+  ],
+  "security": {
+    "mode": "email",
+    "address": "support@oria.one"
+  },
+  "python_unittest": true
+}

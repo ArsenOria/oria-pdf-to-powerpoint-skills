@@ -1,0 +1,7 @@
+{
+  "title": "Dispatch review brief",
+  "slides": [
+    {"title": "Unextracted diagram", "page": 2, "mode": "page-image", "reason": "The original graphic needs visual review."},
+    {"title": "Inspect the ramp layout", "page": 1, "mode": "editable-rebuild", "reason": "The new labels must be editable.", "evidence_lines": [2]}
+  ]
+}

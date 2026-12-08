@@ -1,0 +1,13 @@
+{
+  "skill": "pdf-page-inventory",
+  "should_trigger": [
+    "Inventory the pages in this PDF text export.",
+    "Find figure captions and footnotes with PDF page and line references.",
+    "Which pages in my PDF export have no selectable text?"
+  ],
+  "should_not_trigger": [
+    "Map this existing PDF inventory to slides using these decisions.",
+    "OCR a scanned manuscript.",
+    "Extract Word heading styles directly from a DOCX."
+  ]
+}

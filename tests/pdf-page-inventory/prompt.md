@@ -1,0 +1,1 @@
+Use the pdf-page-inventory skill to run its bundled inventory_pages.py script with pickup-pilot.txt in this working folder and --document 'Synthetic library pickup pilot'. Return the exact stdout only, with no introduction, code fences, or commentary.

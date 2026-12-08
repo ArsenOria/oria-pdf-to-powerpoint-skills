@@ -1,0 +1,14 @@
+{
+  "name": "oria-pdf-to-powerpoint-skills",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-pdf-to-powerpoint",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Inventory page-separated PDF text and build a traceable PowerPoint slide brief."
+    }
+  ]
+}
